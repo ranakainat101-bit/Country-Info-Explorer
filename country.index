@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌍 Country Explorer</h1>
+
+        <button id="darkMode">🌙 Dark Mode</button>
+    </header>
+
+    <main class="detail-container">
+
+        <button class="back-btn"
+            onclick="window.location.href='index.html'">
+            ← Back to Countries
+        </button>
+
+        <p id="loading">Loading country details...</p>
+
+        <section id="countryDetails"></section>
+
+    </main>
+
+    <footer>
+        <p>Country Info Explorer | REST Countries API</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

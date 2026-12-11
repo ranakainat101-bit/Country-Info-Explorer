@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Info Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 Country Explorer</h1>
+        <button id="darkMode">🌙 Dark Mode</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Explore the World</h2>
+            <p>Discover countries, flags, capitals, populations and more...</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-box">
+                <h2 id="totalCountries">0</h2>
+                <p>Total Countries</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="totalPopulation">0</h2>
+                <p>Total Population</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="totalRegions">0</h2>
+                <p>Regions</p>
+            </div>
+        </section>
+
+        <section class="controls">
+            <input type="text" id="searchInput"
+                placeholder="Search country by name...">
+
+            <select id="regionFilter">
+                <option value="all">All Regions</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="az">Name: A to Z</option>
+                <option value="za">Name: Z to A</option>
+                <option value="populationHigh">Population: High to Low</option>
+                <option value="populationLow">Population: Low to High</option>
+            </select>
+
+            <button id="resetBtn">↻ Reset</button>
+        </section>
+
+        <p id="loading">Loading countries from API...</p>
+
+        <p id="errorMessage"></p>
+
+        <section id="countryContainer" class="country-grid"></section>
+
+    </main>
+
+    <footer>
+        <p>Country Info Explorer | Powered by REST Countries API</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
